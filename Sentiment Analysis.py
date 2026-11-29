@@ -1,6 +1,6 @@
 import pandas as pd
 
-text = pd.read_csv ('/Users/arjunbubbar/Desktop/Jetlearn/Data Science/Datasets/sentiments.txt', sep=';',names = ['sentence','sentiment'])
+text = pd.read_csv ('data/sentiments.txt', sep=';',names = ['sentence','sentiment'])
 
 print (text.info ())
 print (text ['sentiment'].value_counts ())

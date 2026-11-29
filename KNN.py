@@ -7,7 +7,7 @@ import numpy as np
 from sklearn.preprocessing import MinMaxScaler
 from sklearn.preprocessing import LabelEncoder
 
-iris_df = pd.read_csv ('/Users/arjunbubbar/Desktop/Jetlearn/Data Science/Datasets/iris.csv')
+iris_df = pd.read_csv ('data/iris.csv')
 
 le = LabelEncoder ()
 

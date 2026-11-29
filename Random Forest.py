@@ -10,7 +10,7 @@ from sklearn.ensemble import RandomForestClassifier
 
 from imblearn.under_sampling import RandomUnderSampler
 
-aidf = pd.read_csv ('/Users/arjunbubbar/Desktop/Jetlearn/Data Science/Datasets/adult_income.csv',sep= ', ')
+aidf = pd.read_csv ('data/adult_income.csv',sep= ', ')
 
 nonnumericalcols = aidf.select_dtypes (include = 'object').columns 
 

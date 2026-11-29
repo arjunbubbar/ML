@@ -4,7 +4,7 @@
 import pandas as pd 
 from sklearn.impute import SimpleImputer
 
-housingdf = pd.read_csv ('/Users/arjunbubbar/Desktop/Jetlearn/Data Science/Datasets/HousingData.csv')
+housingdf = pd.read_csv ('data/HousingData.csv')
 
 housingdf.info ()
 

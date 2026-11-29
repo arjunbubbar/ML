@@ -20,7 +20,7 @@ plt.show ()
 
 # Housing example
 
-housingdf = pd.read_csv ('/Users/arjunbubbar/Desktop/Jetlearn/Data Science/Datasets/HousingData.csv')
+housingdf = pd.read_csv ('data/HousingData.csv')
 
 housingdf = housingdf [['LSTAT','RM','MEDV']]
 

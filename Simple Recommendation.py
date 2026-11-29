@@ -2,7 +2,7 @@
 
 import pandas as pd
 
-moviesdf = pd.read_csv ('/Users/arjunbubbar/Desktop/Jetlearn/Data Science/Datasets/movies_metadata.csv')
+moviesdf = pd.read_csv ('data/movies_metadata.csv')
 
 print (moviesdf.info())
 

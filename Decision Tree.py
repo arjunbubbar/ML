@@ -10,7 +10,7 @@ from sklearn.preprocessing import OneHotEncoder
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import confusion_matrix, classification_report, f1_score
 
-cars_df = pd.read_csv ('/Users/arjunbubbar/Desktop/Jetlearn/Data Science/Datasets/car.csv')
+cars_df = pd.read_csv ('data/car.csv')
 
 X = cars_df.drop (columns=["class"])
 y = cars_df ["class"]

@@ -9,7 +9,7 @@ from sklearn.metrics import confusion_matrix, classification_report
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-titanicdf = pd.read_csv ('/Users/arjunbubbar/Desktop/Jetlearn/Data Science/Datasets/titanic.csv')
+titanicdf = pd.read_csv ('data/titanic.csv')
 
 titanicdf.info ()
 
