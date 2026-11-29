@@ -21,5 +21,6 @@ Datasets referenced as `data/<name>.csv` are standard public teaching sets (iris
 
 - Data-Science: NumPy, pandas and plotting foundations from the same course
 - Fundamentals: Python basics
+- DL: TensorFlow and Keras, continuing from here
 
 Arjun Bubbar
